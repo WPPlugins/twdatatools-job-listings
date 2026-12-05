@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "twdatatools-job-listings/jobs",
+	"title": "TW Data Tools Job Listings",
+	"category": "widgets",
+	"icon": "businessperson",
+	"description": "Live job listings for a company, role or location.",
+	"keywords": [ "jobs", "career pages", "listings" ],
+	"textdomain": "twdatatools-job-listings",
+	"attributes": {
+		"company": { "type": "string", "default": "" },
+		"role": { "type": "string", "default": "" },
+		"location": { "type": "string", "default": "" },
+		"limit": { "type": "integer", "default": 0 },
+		"remote": { "type": "boolean", "default": false },
+		"show_date": { "type": "boolean", "default": true },
+		"columns": { "type": "integer", "default": 1 }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "twdtjl-block-editor",
+	"style": "twdtjl-style"
+}
